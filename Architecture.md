@@ -1,5 +1,5 @@
 # General Architecture
-<img width="674" alt="pic1" src="https://github.com/serinryu/findtrueme/assets/74564995/af512b13-5070-422a-88df-d35525acdfc3">
+<img width="674" alt="pic1" src="https://github.com/serinryu/findtrueme/assets/74564995/dfe7354a-5357-42fb-9f5c-740f17202570">
 
 The monolithic server focuses on rendering views, handling user interfaces, and serving static assets
 , while the API server handles data retrieval and manipulation tasks.
