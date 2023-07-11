@@ -1,9 +1,17 @@
 # Architecture
 <img width="674" alt="pic1" src="https://github.com/serinryu/findtrueme/assets/74564995/f6799016-47da-4755-ad37-5c1fa365b569">
 
+The monolithic server focuses on rendering views, handling user interfaces, and serving static assets
+, while the API server handles data retrieval and manipulation tasks.
+
 
 ## 1. findtrueme Single Server 
-- Tech : Nodejs, Express, MySQL, pug
+- Tech Stack : Nodejs, Express, MySQL, pug
+
+In this case, it is a monolithic web application built with Node.js and pug (a template engine). When a client sends a request, the web application on the server communicates with the database server to retrieve all the necessary data. The server then renders the entire page and sends it back to the client. This architecture follows a single-server setup and can be classified as a monolithic architecture.
+
+Later, I will build a web application divided into separate backend and frontend components, built with Node.js for the backend and React.js for the frontend. When rendering is required, the frontend directly sends API requests to the backend server to retrieve the data needed for that specific portion. This allows for partial re-rendering of the page instead of rendering the entire page again. This architecture separates the backend and frontend servers, following a microservices architecture or a more modular and distributed architecture.
+
 
 ### API document
 > Since the backend and frontend servers are not separated, all the functionality of the application needs to be handled by a single server.
