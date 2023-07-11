@@ -5,7 +5,7 @@ The monolithic server focuses on rendering views, handling user interfaces, and 
 , while the API server handles data retrieval and manipulation tasks.
 
 
-## 1. findtrueme Single Server 
+## 1. findtrueme Monolithic Server 
 - Tech Stack : Nodejs, Express, MySQL, pug
 
 In this case, it is a monolithic web application built with Node.js and pug (a template engine). When a client sends a request, the web application on the server communicates with the database server to retrieve all the necessary data. The server then renders the entire page and sends it back to the client. This architecture follows a single-server setup and can be classified as a monolithic architecture.
