@@ -50,7 +50,7 @@ POST /comments/{:id}/like -> like comment
 
 ## 2. API Client / Server
 
-> Why should user register domain before use API?
+> Why should users register domains that they will use, before using API?
 > * 👉 Because domain registration provides an additional layer of security and control over API usage!
 > * The registration of domains is typically enforced as a security measure to control access to the API and protect the resources it exposes. By requiring developers to register their domains, the API provider can maintain control over who can access and utilize the API. Registering a domain helps in several ways:
 > * Security: It allows the API provider to verify the identity and intentions of the developers who are accessing the API. This helps prevent unauthorized access and misuse of the API.
