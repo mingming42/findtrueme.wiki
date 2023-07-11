@@ -50,4 +50,11 @@ POST /comments/{:id}/like -> like comment
 
 ## 2. API Client / Server
 
+> Why should user register domain before use API?
+> * 👉 Because domain registration provides an additional layer of security and control over API usage!
+> * The registration of domains is typically enforced as a security measure to control access to the API and protect the resources it exposes. By requiring developers to register their domains, the API provider can maintain control over who can access and utilize the API. Registering a domain helps in several ways:
+> * Security: It allows the API provider to verify the identity and intentions of the developers who are accessing the API. This helps prevent unauthorized access and misuse of the API.
+> * Usage tracking and analytics: Registering domains provides visibility into the usage patterns and behavior of developers accessing the API. This information can be valuable for monitoring and managing API usage.
+> * Rate limiting and throttling: With registered domains, the API provider can implement rate limiting or throttling mechanisms to control the number of requests made by each domain. This helps prevent abuse, manage server resources, and ensure fair usage of the API.
+
 <img width="674" alt="pic2" src="https://github-production-user-asset-6210df.s3.amazonaws.com/74564995/252541594-1f85f170-c36a-4751-8d31-4d754c4b980d.png">
