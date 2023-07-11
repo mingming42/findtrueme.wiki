@@ -1,4 +1,4 @@
-# Architecture
+# General Architecture
 <img width="674" alt="pic1" src="https://github.com/serinryu/findtrueme/assets/74564995/f6799016-47da-4755-ad37-5c1fa365b569">
 
 The monolithic server focuses on rendering views, handling user interfaces, and serving static assets
