@@ -13,7 +13,7 @@ In this case, it is a monolithic web application built with Node.js and pug (a t
 Later, I will build a web application divided into separate backend and frontend components, built with Node.js for the backend and React.js for the frontend. When rendering is required, the frontend directly sends API requests to the backend server to retrieve the data needed for that specific portion. This allows for partial re-rendering of the page instead of rendering the entire page again. This architecture separates the backend and frontend servers, following a microservices architecture or a more modular and distributed architecture.
 
 
-### API document
+### 1.1 API document
 > Since the backend and frontend servers are not separated, all the functionality of the application needs to be handled by a single server.
 
 ```
