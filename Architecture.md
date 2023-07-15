@@ -1,4 +1,4 @@
-# General Architecture
+# Architecture
 <img width="674" alt="pic1" src="https://github.com/serinryu/findtrueme/assets/74564995/dfe7354a-5357-42fb-9f5c-740f17202570">
 
 The monolithic server focuses on rendering views, handling user interfaces, and serving static assets
@@ -57,4 +57,9 @@ POST /comments/{:id}/like -> like comment
 > * Usage tracking and analytics: Registering domains provides visibility into the usage patterns and behavior of developers accessing the API. This information can be valuable for monitoring and managing API usage.
 > * Rate limiting and throttling: With registered domains, the API provider can implement rate limiting or throttling mechanisms to control the number of requests made by each domain. This helps prevent abuse, manage server resources, and ensure fair usage of the API.
 
-<img width="674" alt="pic2" src="https://github-production-user-asset-6210df.s3.amazonaws.com/74564995/252541594-1f85f170-c36a-4751-8d31-4d754c4b980d.png">
+![Screenshot 2023-07-15 at 3 23 56 PM](https://github.com/serinryu/findtrueme/assets/74564995/f91301a0-2c72-4271-959b-3b8787d19450)
+
+- In the current project, the service users and API users (developers) are not separated, meaning that when a service user registers a domain, they can also use the API. However, in a more typical structure, it is more appropriate to separate the User table and ApiUser table for management purposes.
+  - In this context, the User table is used to store information about service users. It includes personal information, authentication details (e.g., login information), and permission settings. Service users generally have access to the service's features and functionalities.
+  - On the other hand, the ApiUser table is used to store information about API users (developers). It contains details that developers register and manage to use the API. This can include identifiers, API keys or access tokens, access control, and authentication settings. API users primarily utilize the service's API to request data and integrate the service's functionalities into their applications or systems.
+  - By separating service users and API users and managing them separately, it becomes possible to distinguish their roles and permissions, as well as handle security and authentication-related issues more effectively.
